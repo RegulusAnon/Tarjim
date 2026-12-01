@@ -1,0 +1,17 @@
+1
+00:00:01,000 --> 00:00:03,500
+Good evening, everyone.
+Thank you for coming.
+
+2
+00:00:04,000 --> 00:00:07,200
+<i>We have a long night ahead of us,
+so let's get started.</i>
+
+3
+00:00:08,000 --> 00:00:10,000
+Where is the key?
+
+4
+00:00:10,500 --> 00:00:12,000
+Thank you for coming.
